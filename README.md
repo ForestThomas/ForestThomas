@@ -1,16 +1,16 @@
-## Hi there 👋
+# Yo, I'm ForestThomas 🍕
 
-<!--
-**ForestThomas/ForestThomas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Writing more Bash
 
-Here are some ideas to get you started:
+> Build engineer | Python & FastAPI. Currently building side projects. Big on CTFs. Thai & Korean speaker. ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- type systems
+- distributed systems
+- ⚡ I still keep a TODO.txt.
+- Haskell
+- Perl
+- C++
+- Rust
+- SQL & PostgreSQL
+- 💬 Ask me about CSS
+- 🌱 Learning Arabic and Hungarian
